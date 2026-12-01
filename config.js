@@ -7,9 +7,9 @@ var CFG = {
   name:   'GT GOD PHARMA',
   slogan: 'Glory To God Pharma',
 
-  logo:    'icons/icon-512.png',
-  icon192: 'icons/icon-192.png',
-  icon512: 'icons/icon-512.png',
+  logo:    'https://jobizfr-spec.github.io/GT-GOD-PHARMA/icon-512.png',
+  icon192: 'https://jobizfr-spec.github.io/GT-GOD-PHARMA/icon-192.png',
+  icon512: 'https://jobizfr-spec.github.io/GT-GOD-PHARMA/icon-512.png',
 
   color:  '#1a3a8f',
   accent: '#c9a227',
