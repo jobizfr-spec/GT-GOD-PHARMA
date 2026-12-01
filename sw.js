@@ -1,9 +1,14 @@
 // Changez le numéro de version à chaque mise à jour de l'application
-const C = 'gt-god-pharma-v1';
-const A = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
+importScripts('config.js');
+const C = 'gt-god-pharma-v2';
+const A = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
+const EXT = [CFG.logo, CFG.icon192, CFG.icon512].filter(u => /^https?:/.test(u || ''));
 
 self.addEventListener('install', e => e.waitUntil(
-  caches.open(C).then(c => c.addAll(A)).then(() => self.skipWaiting())
+  caches.open(C).then(async c => {
+    await Promise.all(A.map(u => c.add(u).catch(() => {})));
+    await Promise.all(EXT.map(u => fetch(u, { mode: 'no-cors' }).then(r => c.put(u, r)).catch(() => {})));
+  }).then(() => self.skipWaiting())
 ));
 
 self.addEventListener('activate', e => e.waitUntil(
@@ -12,7 +17,6 @@ self.addEventListener('activate', e => e.waitUntil(
     .then(() => self.clients.claim())
 ));
 
-// Réseau d'abord (mises à jour automatiques), cache si hors ligne
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   e.respondWith(
