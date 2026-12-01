@@ -1,6 +1,6 @@
 // Changez le numéro de version à chaque mise à jour de l'application
 importScripts('config.js');
-const C = 'gt-god-pharma-v2';
+const C = 'gt-god-pharma-v3';
 const A = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 const EXT = [CFG.logo, CFG.icon192, CFG.icon512].filter(u => /^https?:/.test(u || ''));
 
