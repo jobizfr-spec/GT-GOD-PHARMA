@@ -43,7 +43,7 @@ var CFG = {
     name:     'QEVRION SECURE',
     tagline:  'Sécurité informatique et solutions logicielles',
     services: ['Cybersécurité', 'Hacking éthique', 'Développement de logiciels', 'Applications mobiles', 'Formation'],
-    contact:  ' 'quevrionsecure@gmail.com', • ' +243 982 469 651' ',   // ex : 'contact@qevrion.com · +243 ...'
+    contact:  'quevrionsecure@gmail.com • +243 982 469 651'   // ex : 'contact@qevrion.com · +243 ...'
     logo:     'https://jobizfr-spec.github.io/GT-GOD-PHARMA/qevrion-logo.png'    // lien ou chemin du logo QEVRION (facultatif)
   },
 
