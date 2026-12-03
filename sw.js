@@ -1,7 +1,7 @@
 // Changez le numéro de version à chaque mise à jour de l'application
 importScripts('config.js');
-const C = 'gt-god-pharma-v4';
-const A = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
+const C = 'gt-god-pharma-v5';
+const A = ['./', 'index.html', 'config.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'images/slide-pharmacie.jpg', 'images/slide-medicaments.jpg', 'images/slide-sante.jpg', 'images/slide-qevrion-securite.jpg', 'images/slide-qevrion-dev.jpg'];
 const EXT = [CFG.logo, CFG.icon192, CFG.icon512].filter(u => /^https?:/.test(u || ''));
 
 self.addEventListener('install', e => e.waitUntil(
