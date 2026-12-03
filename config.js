@@ -18,7 +18,7 @@ var CFG = {
   rate:   2800,
   margin: 30,
 
-  hours: '',   // ex : 'Lundi au samedi : 8h - 20h' (affiché sur l'accueil si rempli)
+  hours: ''Lundi au samedi : 8h - 20h'',   // ex : 'Lundi au samedi : 8h - 20h' (affiché sur l'accueil si rempli)
 
   // Messages qui défilent en haut de l'accueil
   ticker: [
@@ -43,8 +43,8 @@ var CFG = {
     name:     'QEVRION SECURE',
     tagline:  'Sécurité informatique et solutions logicielles',
     services: ['Cybersécurité', 'Hacking éthique', 'Développement de logiciels', 'Applications mobiles', 'Formation'],
-    contact:  '',   // ex : 'contact@qevrion.com · +243 ...'
-    logo:     ''    // lien ou chemin du logo QEVRION (facultatif)
+    contact:  ' 'quevrionsecure@gmail.com', • ' +243 982 469 651' ',   // ex : 'contact@qevrion.com · +243 ...'
+    logo:     'https://jobizfr-spec.github.io/GT-GOD-PHARMA/qevrion-logo.png'    // lien ou chemin du logo QEVRION (facultatif)
   },
 
   dbName: 'gtgodpharma'   // NE PAS CHANGER : c'est le nom de la base qui contient vos données
