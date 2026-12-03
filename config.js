@@ -44,7 +44,7 @@ var CFG = {
     tagline:  'Sécurité informatique et solutions logicielles',
     services: ['Cybersécurité', 'Hacking éthique', 'Développement de logiciels', 'Applications mobiles', 'Formation'],
     contact:  'quevrionsecure@gmail.com • +243 982 469 651'   // ex : 'contact@qevrion.com · +243 ...'
-    logo:     'https://jobizfr-spec.github.io/GT-GOD-PHARMA/qevrion-logo.png'    // lien ou chemin du logo QEVRION (facultatif)
+    logo:     'https://jobizfr-spec.github.io/GT-GOD-PHARMA/qevrion-logo.jpg'    // lien ou chemin du logo QEVRION (facultatif)
   },
 
   dbName: 'gtgodpharma'   // NE PAS CHANGER : c'est le nom de la base qui contient vos données
